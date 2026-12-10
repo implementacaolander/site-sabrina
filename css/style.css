@@ -801,10 +801,7 @@ h1 em, h2 em, .band__text em{
   .team-note{ font-size:14.5px; text-align:left; }
 
   .btn{ align-self:center; width:100%; padding:15px 22px; }
-  /* no celular, os botões de dentro das seções saem para não repetir:
-     ficam só o da capa, os das faixas café e o botão flutuante */
-  .section .btn--wpp, .consulta__cta{ display:none; }
-  .team-note{ margin-bottom:0; }
+  .consulta__cta{ margin-top:38px; }
 
   .tratamentos{ grid-template-columns:1fr 1fr; gap:12px; margin-top:34px; }
   .trat-card{ min-height:170px; padding:22px 12px; gap:6px; border-radius:20px; }
